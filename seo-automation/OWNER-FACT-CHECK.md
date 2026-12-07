@@ -11,6 +11,7 @@ Legacy claims for property-specific drive times and a late-August opening were r
 ## Updates — December 6, 2026
 
 - **Hot tub and barrel sauna: bookable.** The owner confirmed on August 16, 2026 that the amenities listed on the homepage are installed and available for stays (the note above that list in `index.html`), and answered "Yes its bookable" on October 24, 2026 when asked "Hot tub and sauna: bookable yet?". Cleared for titles, booking copy, structured data and social claims; `scripts/check-seo.mjs` no longer treats them as planned. No inspection paperwork is on file; record it here if the county or an inspector issues any.
+- **Stargazing net, movie theater, propane fire table, exterior lighting and garage ski lounge: bookable.** Asked on December 6, 2026 whether the homepage amenities still listed here as planned were bookable now, the owner answered "They are all bookable now" (19:30 MST). Cleared for titles, booking copy, structured data and social claims; `scripts/check-seo.mjs` no longer treats the stargazing net, theater or exterior lighting as planned. The fire table runs on propane, so call it a propane fire table; no firepit has been confirmed, and the checker still flags "firepit". No inspection paperwork is on file for any of these.
 - **Fireplaces are gas.** Two gas fireplaces, in the living room and the basement, owner-confirmed November 29, 2026. Never describe a wood stove, a wood fire or firewood.
 - **Social profile URLs approved for the site.** The owner approved listing the profiles in the footer and in `sameAs` on December 6, 2026, and each URL loaded the property's own profile that day: Instagram `https://www.instagram.com/thenorthpineoverlook/`, Facebook `https://www.facebook.com/TheNorthPineOverlook`, Pinterest `https://www.pinterest.com/TheNorthPineOverlook/`, TikTok `https://www.tiktok.com/@thenorthpineoverlook`, Threads `https://www.threads.com/@thenorthpineoverlook`, X `https://x.com/ThePineOverlook`, Tumblr `https://www.tumblr.com/thenorthpineoverlook`. The YouTube channel URL is not recorded yet.
 
@@ -29,13 +30,16 @@ For the fastest safe handoff, the owner can provide one dated source for each of
 
 ## Amenities
 
-- [x] Renovation-plan list recorded as planned, not bookable: hot tub, barrel sauna, stargazing nets, theater, lounge, bedroom upgrades, firepit courtyard, exterior lighting, guest-capacity work, and kitchen setup (July 15, 2026; the hot tub and sauna have since been confirmed bookable, see Updates, December 6, 2026)
+- [x] Renovation-plan list recorded as planned, not bookable: hot tub, barrel sauna, stargazing nets, theater, lounge, bedroom upgrades, firepit courtyard, exterior lighting, guest-capacity work, and kitchen setup (July 15, 2026. Since confirmed bookable: the hot tub, barrel sauna, stargazing net, theater, garage lounge and exterior lighting, plus a propane fire table; see Updates, December 6, 2026)
 - [x] Hot tub included in bookable stays — owner-confirmed August 16 and October 24, 2026 (see Updates, December 6, 2026); no inspection paperwork on file
 - [x] Barrel sauna included in bookable stays — owner-confirmed August 16 and October 24, 2026 (see Updates, December 6, 2026); no inspection paperwork on file
 - [x] Fireplaces — two gas fireplaces (living room and basement), owner-confirmed November 29, 2026; never a wood stove
-- [ ] Stargazing nets installed, inspected, safe, and included in bookable stays
-- [ ] Theater/projector complete and usable
-- [ ] Firepit complete, allowed, and accompanied by current fire-safety rules
+- [x] Stargazing net included in bookable stays — owner-confirmed December 6, 2026 (see Updates); no inspection paperwork on file
+- [x] Movie theater included in bookable stays — owner-confirmed December 6, 2026 (see Updates)
+- [x] Garage ski lounge included in bookable stays — owner-confirmed December 6, 2026 (see Updates)
+- [x] Exterior lighting — owner-confirmed December 6, 2026 (see Updates)
+- [x] Propane fire table on the upper deck included in bookable stays — owner-confirmed December 6, 2026 (see Updates); check Park County's current fire restrictions before featuring it in a given week
+- [ ] Firepit — none confirmed; do not describe one
 - [ ] Bedroom layout and bed types
 - [ ] Kitchen inventory
 - [ ] Wi-Fi, parking, self check-in, heating/cooling, laundry, and outdoor lighting
