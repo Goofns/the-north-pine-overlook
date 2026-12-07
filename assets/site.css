@@ -448,7 +448,7 @@ footer{border-top:1px solid var(--moss-soft);padding:var(--s-6) 0 var(--s-4);bac
 .foot-top{display:grid;grid-template-columns:1.1fr 2fr;gap:var(--s-5) var(--s-6);padding-bottom:var(--s-5);border-bottom:1px solid var(--moss-soft)}
 .foot-brand .foot-logo{width:190px;height:auto;display:block}
 .foot-brand p{color:var(--sage);font-size:.88rem;margin-top:var(--s-3);max-width:32ch}
-.foot-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s-4) var(--s-3)}
+.foot-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s-4) var(--s-3)}
 .foot-col h4{font-family:var(--body);font-size:.66rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--lantern);margin-bottom:var(--s-2)}
 .foot-col a{display:block;color:var(--sage);font-size:.88rem;padding:5px 0;transition:color .2s var(--ease)}
 .foot-col a:hover{color:var(--birch)}

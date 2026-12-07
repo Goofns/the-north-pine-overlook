@@ -514,9 +514,12 @@ for (const page of sitemapPages) {
 
 // Keep this list aligned with owner-verified property facts. Remove an item only
 // after it is installed, inspected, and genuinely available to book.
+// Hot tub and sauna were removed on December 6, 2026. The owner confirmed on
+// August 16, 2026 that the homepage amenities are installed and available for
+// stays (see the note above the amenities list in index.html), and answered
+// "Yes its bookable" on October 24, 2026 when asked "Hot tub and sauna: bookable
+// yet?". Recorded in seo-automation/OWNER-FACT-CHECK.md.
 const plannedAmenities = [
-  { label: "hot tub", pattern: /\bhot tub\b/i },
-  { label: "sauna", pattern: /\bsauna\b/i },
   { label: "stargazing nets", pattern: /\bstargazing nets?\b/i },
   { label: "theater", pattern: /\btheater\b/i },
   { label: "firepit", pattern: /\bfire\s?pit\b/i },

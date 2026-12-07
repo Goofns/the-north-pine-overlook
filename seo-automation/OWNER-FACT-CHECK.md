@@ -4,9 +4,15 @@ Do not copy marketing claims from the current site into **Property Facts** witho
 
 ## Current audited state — July 15, 2026
 
-Verified system facts: the public brand name, Bailey/Colorado area wording, canonical website, public contact email, local no-precise-location guardrail, and current repository measurement setup. Owner-confirmed facts now also include three bedrooms, 2.5 bathrooms, a current maximum of eight overnight guests subject to county/permit revalidation, 3:00 PM check-in, 10:00 AM check-out, pets allowed, future pet and cleaning fees, lower-level amenities requiring stairs, the direct-booking inquiry email, the approved Instagram profile URL, and the planned-only renovation list.
+Verified system facts: the public brand name, Bailey/Colorado area wording, canonical website, public contact email, local no-precise-location guardrail, and current repository measurement setup. Owner-confirmed facts now also include three bedrooms, 2.5 bathrooms, a maximum of six overnight guests (the county/permit limit, revalidated September 9, 2026), 3:00 PM check-in, 10:00 AM check-out, pets allowed, future pet and cleaning fees, lower-level amenities requiring stairs, the direct-booking inquiry email, the approved Instagram profile URL, and the planned-only renovation list.
 
-Legacy claims for six guests, finished hot tub/sauna, property-specific drive times, and a late-August opening were removed from public copy or placed on publishing hold. The old six-guest claim must not be restored: the owner has confirmed a current maximum of eight, but the applicable county/permit limit must be rechecked before reservations open and before any public occupancy claim.
+Legacy claims for property-specific drive times and a late-August opening were removed from public copy or placed on publishing hold. The county/permit limit of six overnight guests was owner-confirmed on September 9, 2026; it supersedes the July 15 figure of eight, and the published "Sleeps 6" is the approved claim. Recheck it against the short-term-rental license when that is issued.
+
+## Updates — December 6, 2026
+
+- **Hot tub and barrel sauna: bookable.** The owner confirmed on August 16, 2026 that the amenities listed on the homepage are installed and available for stays (the note above that list in `index.html`), and answered "Yes its bookable" on October 24, 2026 when asked "Hot tub and sauna: bookable yet?". Cleared for titles, booking copy, structured data and social claims; `scripts/check-seo.mjs` no longer treats them as planned. No inspection paperwork is on file; record it here if the county or an inspector issues any.
+- **Fireplaces are gas.** Two gas fireplaces, in the living room and the basement, owner-confirmed November 29, 2026. Never describe a wood stove, a wood fire or firewood.
+- **Social profile URLs approved for the site.** The owner approved listing the profiles in the footer and in `sameAs` on December 6, 2026, and each URL loaded the property's own profile that day: Instagram `https://www.instagram.com/thenorthpineoverlook/`, Facebook `https://www.facebook.com/TheNorthPineOverlook`, Pinterest `https://www.pinterest.com/TheNorthPineOverlook/`, TikTok `https://www.tiktok.com/@thenorthpineoverlook`, Threads `https://www.threads.com/@thenorthpineoverlook`, X `https://x.com/ThePineOverlook`, Tumblr `https://www.tumblr.com/thenorthpineoverlook`. The YouTube channel URL is not recorded yet.
 
 For the fastest safe handoff, the owner can provide one dated source for each of these first: legal operating name; county/permit occupancy limit; completed STR license and display rule; installed/bookable amenities; final minimum-stay, pet-fee, cleaning-fee, and cancellation policies; complete accessibility information; property access/vehicle guidance; payment process and listing URLs; additional approved social URLs; and photo-rights confirmation.
 
@@ -14,7 +20,7 @@ For the fastest safe handoff, the owner can provide one dated source for each of
 
 - [ ] Legal/operating property name
 - [x] Bedrooms and bathrooms — 3 bedrooms and 2.5 bathrooms, owner-confirmed July 15, 2026
-- [x] Current owner-confirmed maximum occupancy — 8 overnight guests as of July 15, 2026; recheck the county/permit limit before reservations open and before publishing an occupancy claim, and apply any lower limit immediately
+- [x] Approved maximum occupancy — **6 overnight guests**, the county/permit limit, owner-confirmed September 9, 2026. Supersedes the 8 recorded July 15, 2026 under the standing rule that the lower limit governs. Recheck against the STR license when it is issued
 - [ ] Short-term-rental license number and where it must be displayed — licensing is in progress; no number is available yet
 - [ ] Exact public location wording and whether ZIP code or coordinates may be published
 - [x] Specific accessibility limitation — lower-level amenities require stairs, owner-confirmed July 15, 2026
@@ -23,9 +29,10 @@ For the fastest safe handoff, the owner can provide one dated source for each of
 
 ## Amenities
 
-- [x] Renovation-plan list recorded as planned, not bookable: hot tub, barrel sauna, stargazing nets, theater, lounge, bedroom upgrades, firepit courtyard, exterior lighting, guest-capacity work, and kitchen setup
-- [ ] Hot tub installed, inspected, operating, and included in bookable stays
-- [ ] Sauna installed, inspected, operating, and included in bookable stays
+- [x] Renovation-plan list recorded as planned, not bookable: hot tub, barrel sauna, stargazing nets, theater, lounge, bedroom upgrades, firepit courtyard, exterior lighting, guest-capacity work, and kitchen setup (July 15, 2026; the hot tub and sauna have since been confirmed bookable, see Updates, December 6, 2026)
+- [x] Hot tub included in bookable stays — owner-confirmed August 16 and October 24, 2026 (see Updates, December 6, 2026); no inspection paperwork on file
+- [x] Barrel sauna included in bookable stays — owner-confirmed August 16 and October 24, 2026 (see Updates, December 6, 2026); no inspection paperwork on file
+- [x] Fireplaces — two gas fireplaces (living room and basement), owner-confirmed November 29, 2026; never a wood stove
 - [ ] Stargazing nets installed, inspected, safe, and included in bookable stays
 - [ ] Theater/projector complete and usable
 - [ ] Firepit complete, allowed, and accompanied by current fire-safety rules
@@ -66,7 +73,8 @@ Local safety, fees, regulations, trail conditions, and hours need a new check im
 
 - [x] Public contact email `admin@thenorthpineoverlook.com` verified against the connected Gmail profile on July 15, 2026
 - [x] Instagram profile URL `https://www.instagram.com/thenorthpineoverlook/` owner-confirmed July 15, 2026
-- [ ] TikTok, YouTube, X, Facebook, Pinterest, or other profile URLs not separately owner-approved
+- [x] Facebook, Pinterest, TikTok, Threads, X and Tumblr profile URLs — owner approved listing them on the site December 6, 2026; each verified live that day (see Updates)
+- [ ] YouTube channel URL — not recorded yet
 - [ ] Rights or licenses for every photo and video; use the [Pinterest rights-clearance ledger](../pinterest/RIGHTS-CLEARANCE.md) for the four distinct legacy source photos
 - [ ] Public map shows only an approved approximate area
 - [ ] No private address appears in copy, structured data, images, or metadata unnecessarily
