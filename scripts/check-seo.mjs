@@ -519,11 +519,13 @@ for (const page of sitemapPages) {
 // stays (see the note above the amenities list in index.html), and answered
 // "Yes its bookable" on October 24, 2026 when asked "Hot tub and sauna: bookable
 // yet?". Recorded in seo-automation/OWNER-FACT-CHECK.md.
+//
+// Stargazing nets, theater and exterior lighting were removed the same evening:
+// asked whether the homepage amenities still listed as planned were bookable,
+// the owner answered "They are all bookable now". The confirmed fire feature is
+// a propane fire table, so "firepit" stays here: no firepit has been confirmed.
 const plannedAmenities = [
-  { label: "stargazing nets", pattern: /\bstargazing nets?\b/i },
-  { label: "theater", pattern: /\btheater\b/i },
   { label: "firepit", pattern: /\bfire\s?pit\b/i },
-  { label: "exterior lighting", pattern: /\bexterior lighting\b/i },
 ];
 const truthfulQualifier = /\b(?:after installation|ahead of opening|before (?:booking|dates|opening|reservations)|coming soon|future|in progress|not (?:a promise|available|bookable|open|yet)|opening list|plan(?:ned)?|renovation|still being (?:prepared|renovated)|underway|when (?:completed|confirmed|finished)|will (?:be|feature|have|include|offer))\b/i;
 const currentClaimCue = /\b(?:access|all to yourselves|all yours|available|back in|book|enjoy|features?|has|includes?|installed|offers?|open|provides?|ready|relax|return to|soak|swimsuit for|use of|waiting|with)\b/i;
